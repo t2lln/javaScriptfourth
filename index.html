@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript JSON </title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 20px;
+      background-color: #f4f7f6;
+      color: #333;
+    }
+    h1 {
+      text-align: center;
+      color: #0056b3;
+    }
+    .section {
+      background: #fff;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .section h2 {
+      border-bottom: 2px solid #0056b3;
+      padding-bottom: 5px;
+      color: #0056b3;
+    }
+    .task {
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #ccc;
+    }
+    .task h4 {
+      margin: 0 0 5px 0;
+      color: #222;
+    }
+    ul {
+      margin: 5px 0;
+      padding-left: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #0056b3;
+      color: white;
+    }
+    .card {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      padding: 10px;
+      background: #fafafa;
+      width: 250px;
+    }
+    pre {
+      background: #272822;
+      color: #f8f8f2;
+      padding: 10px;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+    .chart-bar {
+      height: 20px;
+      background-color: #28a745;
+      margin: 5px 0;
+      color: white;
+      text-align: right;
+      padding-right: 5px;
+      font-size: 12px;
+      line-height: 20px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>JavaScript JSON Assignment Solutions</h1>
+  <p><em>Note: Open Developer Console (F12) to inspect outputs for tasks logged to the console.</em></p>
+
+  <div class="section">
+    <h2>Part A: JSON.parse() - DOM Output</h2>
+    <div class="task">
+      <h4>10: Task List</h4>
+      <ul id="task-list"></ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Part B: JSON.stringify() - DOM Output</h2>
+    <div class="task">
+      <h4>20: Stringify, Parse, and Display</h4>
+      <div id="user-display"></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Part C: JSON + APIs</h2>
+    <div class="task" id="task-22">
+      <h4>22: First Post Title</h4>
+    </div>
+
+    <div class="task">
+      <h4>23: Completed Todos</h4>
+      <ul id="completed-todos"></ul>
+    </div>
+
+    <div class="task">
+      <h4>24: Display Image from API</h4>
+      <div id="image-container"></div>
+    </div>
+
+    <div class="task">
+      <h4>26: User Dynamic Card</h4>
+      <div id="user-card-container"></div>
+    </div>
+
+    <div class="task">
+      <h4>27: First 5 Comments</h4>
+      <ul id="comments-list"></ul>
+    </div>
+
+    <div class="task">
+      <h4>28 & 29: Fetch Formatted JSON to &lt;pre&gt;</h4>
+      <button id="fetch-btn">Fetch Data</button>
+      <pre id="json-pre">Click the button above to load JSON...</pre>
+    </div>
+
+    <div class="task">
+      <h4>30: Products Table</h4>
+      <div id="table-container"></div>
+    </div>
+
+    <div class="task">
+      <h4>32: Real-time Search Filter</h4>
+      <input type="text" id="search-input" placeholder="Search posts by title...">
+      <ul id="search-results"></ul>
+    </div>
+
+    <div class="task">
+      <h4>Bonus Task: Form Storage Auto-Save</h4>
+      <form id="bonus-form">
+        <input type="text" id="form-name" placeholder="Name" style="margin-bottom: 5px;"><br>
+        <input type="email" id="form-email" placeholder="Email"><br>
+      </form>
+    </div>
+
+    <div class="task">
+      <h4>33: Mini Dashboard</h4>
+      <div id="dashboard" style="padding: 10px; border-radius: 5px;"></div>
+    </div>
+
+    <div class="task">
+      <h4>35: API Data Graph (Pure DOM)</h4>
+      <div id="chart-container"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
